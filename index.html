@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog CEO - L'Univers des Chiens</title>
+    <meta name="description" content="Découvrez des photos de chiens aléatoires et par race avec l'API Dog CEO.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="app-header">
+        <div class="container">
+            <h1>🐶 Dog CEO Explorer</h1>
+            <p>Une dose de bonheur canin à chaque clic !</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Controls Section -->
+        <section class="controls">
+            <div class="control-group">
+                <label for="breed-select">Choisir une race</label>
+                <div class="select-wrapper">
+                    <select id="breed-select">
+                        <option value="">Toutes les races</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="btn-random" class="btn btn-primary">
+                <span class="icon">🎲</span> Chien Aléatoire
+            </button>
+        </section>
+
+        <!-- Main Display Section -->
+        <section class="main-display">
+            <div id="image-container" class="image-card">
+                <div id="loading" class="loader hidden"></div>
+                <img id="dog-image" src="" alt="Photo de chien" class="hidden">
+                <div id="error-message" class="error hidden"></div>
+            </div>
+            <h2 id="breed-name" class="breed-title hidden">Race inconnue</h2>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery-section" class="gallery-section hidden">
+            <h3>Plus de photos de cette race</h3>
+            <div id="gallery-grid" class="gallery-grid">
+                <!-- Thumbnails will be injected here -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="app-footer">
+        <p>Propulsé par <a href="https://dog.ceo/dog-api" target="_blank">Dog CEO API</a> | Design avec ❤️</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
